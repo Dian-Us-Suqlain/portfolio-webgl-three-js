@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dian Us Suqlain — Creative Developer</title>
+    <meta
+      name="description"
+      content="Dian Us Suqlain — software engineer & creative developer building immersive, real-time web experiences."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8ec0'/%3E%3Cstop offset='1' stop-color='%23ffd97a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23160c2b'%3ED%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Persistent animated WebGL backdrop -->
+    <canvas id="scene"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <!-- Loading veil -->
+    <div id="loader" class="loader">
+      <div class="loader__mark">DIAN</div>
+      <div class="loader__bar"><span id="loader-fill"></span></div>
+      <div class="loader__hint">loading the world</div>
+    </div>
+
+    <!-- Fixed navigation -->
+    <header class="nav" id="nav">
+      <a href="#home" class="nav__brand">
+        <span class="nav__logo">DS</span>
+        <span class="nav__name">Dian&nbsp;Us&nbsp;Suqlain</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#about" data-link="about">About</a>
+        <a href="#work" data-link="work">Work</a>
+        <a href="#experience" data-link="experience">Experience</a>
+        <a href="#contact" data-link="contact">Contact</a>
+        <a href="/immersive.html" class="nav__immersive" target="_blank" rel="noopener">Immersive ↗</a>
+      </nav>
+      <a href="#contact" class="btn btn--ghost nav__cta">Let’s talk</a>
+    </header>
+
+    <main>
+      <!-- ===================== HERO ===================== -->
+      <section id="home" class="section hero" data-shot="0">
+        <div class="hero__inner">
+          <p class="kicker reveal">Software Engineer · Creative Developer</p>
+          <h1 class="hero__title reveal" data-delay="1">
+            <span class="hero__line">I build worlds</span>
+            <span class="hero__line accent">on the web.</span>
+          </h1>
+          <p class="hero__lede reveal" data-delay="2">
+            Real-time graphics, thoughtful interfaces, and the small details that make
+            software feel alive. Currently engineering learning experiences
+            <a href="https://www.educative.io" target="_blank" rel="noopener">@ Educative</a>.
+          </p>
+          <div class="hero__cta reveal" data-delay="3">
+            <a href="#work" class="btn btn--solid">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+        <a href="#about" class="scroll-cue" aria-label="Scroll down">
+          <span></span>scroll
+        </a>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section id="about" class="section panel" data-shot="1">
+        <div class="wrap about">
+          <div class="about__copy">
+            <p class="eyebrow reveal">01 — About</p>
+            <h2 class="reveal" data-delay="1">
+              A developer who treats the browser like a canvas.
+            </h2>
+            <p class="reveal" data-delay="2">
+              I’m Dian — an engineer who lives where design and code overlap. I care about
+              motion, performance, and the feeling a product leaves behind. Over the years
+              I’ve shipped everything from data-heavy dashboards to playful, GPU-driven
+              experiences like the one drifting behind this page.
+            </p>
+            <p class="reveal" data-delay="3">
+              When I’m not shipping, I’m reverse-engineering shaders, sketching interfaces,
+              and chasing that perfect 60fps.
+            </p>
+          </div>
+          <ul class="stats">
+            <li class="reveal"><b data-count="6">0</b><span>years building</span></li>
+            <li class="reveal" data-delay="1"><b data-count="40">0</b><span>projects shipped</span></li>
+            <li class="reveal" data-delay="2"><b data-count="12">0</b><span>happy teams</span></li>
+            <li class="reveal" data-delay="3"><b data-count="60">0</b><span>frames / second</span></li>
+          </ul>
+        </div>
+
+        <!-- skill marquee -->
+        <div class="marquee reveal" data-delay="2" aria-hidden="true">
+          <div class="marquee__track">
+            <span>TypeScript</span><span>·</span><span>React</span><span>·</span>
+            <span>Three.js</span><span>·</span><span>WebGL / GLSL</span><span>·</span>
+            <span>Node.js</span><span>·</span><span>Next.js</span><span>·</span>
+            <span>GSAP</span><span>·</span><span>Framer Motion</span><span>·</span>
+            <span>Python</span><span>·</span><span>Design Systems</span><span>·</span>
+            <span>TypeScript</span><span>·</span><span>React</span><span>·</span>
+            <span>Three.js</span><span>·</span><span>WebGL / GLSL</span><span>·</span>
+            <span>Node.js</span><span>·</span><span>Next.js</span><span>·</span>
+            <span>GSAP</span><span>·</span><span>Framer Motion</span><span>·</span>
+            <span>Python</span><span>·</span><span>Design Systems</span><span>·</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== WORK ===================== -->
+      <section id="work" class="section panel" data-shot="2">
+        <div class="wrap">
+          <p class="eyebrow reveal">02 — Selected Work</p>
+          <h2 class="reveal" data-delay="1">Things I’ve made.</h2>
+
+          <div class="cards">
+            <a class="card reveal" href="#contact" style="--g1:#ff7eb6;--g2:#ffd36e;">
+              <div class="card__thumb"><span>01</span></div>
+              <div class="card__body">
+                <h3>Aurora — 3D Product Configurator</h3>
+                <p>A real-time, cel-shaded configurator letting users remix a product in-browser.</p>
+                <div class="tags"><span>Three.js</span><span>GLSL</span><span>React</span></div>
+              </div>
+            </a>
+            <a class="card reveal" data-delay="1" href="#contact" style="--g1:#8a7bff;--g2:#5be3ff;">
+              <div class="card__thumb"><span>02</span></div>
+              <div class="card__body">
+                <h3>Lumen — Learning Platform</h3>
+                <p>An interactive coding-course UI with live editors and progress storytelling.</p>
+                <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Node</span></div>
+              </div>
+            </a>
+            <a class="card reveal" data-delay="2" href="#contact" style="--g1:#5be3ff;--g2:#a6ff9e;">
+              <div class="card__thumb"><span>03</span></div>
+              <div class="card__body">
+                <h3>Drift — Generative Art Toy</h3>
+                <p>A shader playground that turns mouse motion into endless flow fields.</p>
+                <div class="tags"><span>WebGL</span><span>Canvas</span><span>GSAP</span></div>
+              </div>
+            </a>
+            <a class="card reveal" data-delay="3" href="#contact" style="--g1:#ffd36e;--g2:#ff7eb6;">
+              <div class="card__thumb"><span>04</span></div>
+              <div class="card__body">
+                <h3>Atlas — Data Dashboard</h3>
+                <p>A snappy analytics suite with animated charts and 60fps interactions.</p>
+                <div class="tags"><span>React</span><span>D3</span><span>Design System</span></div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EXPERIENCE ===================== -->
+      <section id="experience" class="section panel" data-shot="3">
+        <div class="wrap">
+          <p class="eyebrow reveal">03 — Experience</p>
+          <h2 class="reveal" data-delay="1">The path so far.</h2>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="timeline__year">2023 — Now</span>
+              <div>
+                <h3>Software Engineer · Educative</h3>
+                <p>Building interactive learning experiences used by millions of developers.</p>
+              </div>
+            </li>
+            <li class="reveal" data-delay="1">
+              <span class="timeline__year">2021 — 2023</span>
+              <div>
+                <h3>Frontend Engineer · Studio (Freelance)</h3>
+                <p>Crafted award-leaning marketing sites with motion and WebGL at their core.</p>
+              </div>
+            </li>
+            <li class="reveal" data-delay="2">
+              <span class="timeline__year">2019 — 2021</span>
+              <div>
+                <h3>Full-Stack Developer</h3>
+                <p>Shipped dashboards and internal tools end-to-end across web and API.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section id="contact" class="section panel contact" data-shot="4">
+        <div class="wrap contact__inner">
+          <p class="eyebrow reveal">04 — Contact</p>
+          <h2 class="contact__title reveal" data-delay="1">
+            Let’s build something<br /><span class="accent">worth remembering.</span>
+          </h2>
+          <a class="contact__email reveal" data-delay="2" href="mailto:dianussuqlain1@gmail.com">
+            dianussuqlain1@gmail.com
+          </a>
+          <a class="contact__phone reveal" data-delay="2" href="tel:+923034125027">
+            +92 303 4125027
+          </a>
+          <div class="socials reveal" data-delay="3">
+            <a href="https://github.com/Dian-Us-Suqlain" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/dianussuqlain1/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:dianussuqlain1@gmail.com">Email</a>
+          </div>
+        </div>
+        <footer class="footer">
+          <span>© <span id="year"></span> Dian Us Suqlain</span>
+          <span>Built with Three.js · WebGL · <span id="fps">— fps</span></span>
+          <button id="toggle-motion" class="ghost-btn">⦿ auto-cam</button>
+        </footer>
+      </section>
+    </main>
+
+    <div class="grain" aria-hidden="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
