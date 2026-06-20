@@ -1,9 +1,13 @@
 import { createScene } from "./scene.js";
+import { inject } from "@vercel/analytics";
 
 /* =========================================================================
    Immersive view — the scene and nothing else. The camera tours every
    angle on its own (cinematic mode); no text, no panels, no scrolling.
    ========================================================================= */
+
+// Initialize Vercel Analytics
+inject();
 
 const loader = document.getElementById("loader");
 const fill = document.getElementById("loader-fill");
