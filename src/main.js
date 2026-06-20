@@ -1,9 +1,13 @@
 import { createScene } from "./scene.js";
+import { inject } from "@vercel/analytics";
 
 /* =========================================================================
    Portfolio page — the shared dusk scene as a backdrop, plus all the
    scroll-driven choreography (camera shots, reveals, counters, nav).
    ========================================================================= */
+
+// Initialize Vercel Analytics
+inject();
 
 const loader = document.getElementById("loader");
 const fill = document.getElementById("loader-fill");
